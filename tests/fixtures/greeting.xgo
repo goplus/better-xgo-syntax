@@ -1,0 +1,16 @@
+# Run a greeting when the handler starts.
+func onStart(run func()) {
+	run()
+}
+
+func hello() {
+	names := ["Ada", "Lin"]
+	for name in names {
+		echo "Hi ${name}"
+	}
+}
+
+onStart => {
+	hello()
+	echo "literal $${name}"
+}
